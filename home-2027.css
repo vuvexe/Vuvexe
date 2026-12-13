@@ -1,0 +1,96 @@
+/* Trang chủ Vũ Vé Xe – Cụm 3 (bản mẫu 13/12/2026). Chỉ dùng class mới vx-*; không ghi đè banner Tết trừ 1 sửa lỗi khổ 561–900px. */
+
+/* Sửa lỗi: ở 561–900px, quy tắc (max-width:1100px) đặt sau trong tet-2027.css đè quy tắc 900px → cột chữ hero bị ép 1 chữ/dòng */
+@media (min-width:561px) and (max-width:900px){.tet-hero-in{grid-template-columns:110px minmax(0,1fr)}}
+
+.vx-sec{padding:34px 0 8px}
+.vx-sub{text-align:center;color:#5b4636;max-width:760px;margin:-6px auto 18px;font-size:15.5px;line-height:1.6}
+
+/* ===== Tuyến chủ lực: 10 thẻ, mỗi thẻ 1 chiều ===== */
+.vx-group{margin:6px 0 20px}
+.vx-group-h{display:flex;align-items:center;gap:10px;margin:0 0 12px;font-size:19px;color:var(--tet-navy,#0b2a5b);font-weight:800}
+.vx-group-h::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--tet-red,#c8102e)}
+.vx-rcard-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.vx-rcard a{display:grid;grid-template-columns:40% 1fr;height:168px;background:#fff;border:1px solid #f1e2c9;border-radius:16px;overflow:hidden;box-shadow:0 6px 16px rgba(90,30,0,.10);text-decoration:none;color:inherit;transition:transform .18s,box-shadow .18s}
+.vx-rcard a:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(90,30,0,.16)}
+.vx-rcard a:focus-visible{outline:3px solid var(--tet-gold,#ffc83d);outline-offset:3px}
+.vx-rcard-ph{display:block;position:relative;height:100%;overflow:hidden;background:linear-gradient(135deg,#ffe3b0,#f6a46f)}
+.vx-rcard-ph picture,.vx-rcard-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.vx-rcard-body{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:14px 16px}
+.vx-rcard-tag{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.3px;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#fde7ea;color:var(--tet-red,#c8102e)}
+.vx-rcard-tag.ve{background:#e6eefb;color:var(--tet-navy2,#123d7a)}
+.vx-rcard h3{margin:0;font-size:19px;line-height:1.3;color:#2c1a12}
+.vx-rcard-btn{align-self:flex-start;background:var(--tet-red,#c8102e);color:#fff;font-weight:800;font-size:14.5px;padding:9px 16px;border-radius:999px}
+.vx-rcard a:hover .vx-rcard-btn{background:#a50d22}
+.vx-other{margin-top:6px}
+
+/* ===== Lợi ích ===== */
+.vx-why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.vx-why-item{background:#fff;border-radius:16px;padding:18px 16px;border:1px solid #f1e2c9;box-shadow:0 6px 16px rgba(90,30,0,.08)}
+.vx-why-item i{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--tet-red,#c8102e),#e3262f);color:#fff;margin-bottom:10px}
+.vx-why-item b{display:block;font-size:17px;color:#2c1a12;margin-bottom:6px}
+.vx-why-item p{margin:0;font-size:14.5px;line-height:1.55;color:#5b4636}
+.vx-cta-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0 0}
+.vx-btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font-weight:800;text-decoration:none;font-size:15px;background:var(--tet-red,#c8102e);color:#fff}
+.vx-btn.alt{background:#fff;color:var(--tet-navy,#0b2a5b);border:2px solid #cfdcf0}
+
+/* ===== Hình ảnh xe ===== */
+.vx-gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.vx-gal-grid figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;border:1px solid #eadfcd;box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.vx-gal-grid img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.vx-gal-grid figcaption{padding:9px 12px;font-size:14px;font-weight:700;color:#2c1a12}
+.vx-gal-note{font-size:12.5px;color:#7a6656;text-align:center;margin:12px 0 0}
+
+/* ===== Video ===== */
+.vx-video-in{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#0b2a5b,#123d7a);border-radius:20px;padding:22px;color:#fff}
+.vx-video{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#0b2a5b}
+.vx-play{all:unset;cursor:pointer;position:absolute;inset:0;display:block;background:url(assets/tet-2027/phong-canh.svg) center bottom/cover no-repeat,linear-gradient(180deg,#8b6aa8,#ffc27e)}
+.vx-play .vx-bus{position:absolute;left:6%;bottom:10%;width:46%;height:auto}
+.vx-play .vx-fam{position:absolute;right:5%;bottom:6%;width:44%;height:auto}
+.vx-play .vx-logo{position:absolute;left:4%;top:6%;width:22%;height:auto;background:#fff;border-radius:10px;padding:4px}
+.vx-play .vx-icon{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:rgba(200,16,46,.94);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 10px rgba(255,255,255,.25)}
+.vx-play:focus-visible .vx-icon{outline:3px solid #ffc83d;outline-offset:4px}
+.vx-video video{width:100%;height:100%;display:block;background:#000}
+.vx-video-txt h2{margin:0 0 8px;color:#ffc83d;font-size:26px}
+.vx-video-txt p{margin:0 0 10px;line-height:1.6;color:#e8eefa}
+.vx-video-txt .vx-note{font-size:13.5px;color:#c7d4ee}
+.vx-video-txt .vx-btn{background:#ffc83d;color:#3a1d12}
+
+/* ===== Đánh giá (giữ nội dung ảnh tin nhắn thật) ===== */
+.vx-fb-sub{text-align:center;color:#58718a;margin:-4px auto 16px;max-width:720px;font-size:15px}
+.customer-feedback .feedback{border-radius:16px;box-shadow:0 8px 20px rgba(7,92,174,.08)}
+.vx-fb-cta{text-align:center;margin:14px 0 0}
+
+/* ===== Du lịch & dịch vụ khác ===== */
+.vx-travel-head{text-align:center;padding:28px 16px 6px}
+.vx-travel-head h2{margin:0 0 6px;font-size:24px;color:#0b2a5b}
+.vx-travel-head p{margin:0;color:#58718a;font-size:15px}
+.vx-travel-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:12px 0 0}
+.vx-travel-links a{background:#fff;border:1px solid #cfdcf0;border-radius:999px;padding:8px 14px;font-weight:700;color:#123d7a;text-decoration:none;font-size:14px}
+
+/* ===== Responsive ===== */
+@media (max-width:1100px){.vx-why-grid{grid-template-columns:repeat(2,1fr)}.vx-gal-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.vx-video-in{grid-template-columns:1fr}}
+/* 561–900px: thẻ dọc (ảnh trên, chữ dưới), 2 cột – tránh chữ và nút bị ép */
+@media (min-width:561px) and (max-width:900px){
+ .vx-rcard a{grid-template-columns:1fr;grid-template-rows:auto 1fr;height:auto}
+ .vx-rcard-ph{aspect-ratio:16/9;height:auto}
+ .vx-rcard-body{padding:12px 14px 14px}
+ .vx-rcard h3{font-size:17px}
+}
+@media (max-width:560px){
+ .vx-sec{padding:24px 0 4px}
+ .vx-rcard-grid{grid-template-columns:1fr;gap:10px}
+ .vx-rcard a{grid-template-columns:36% 1fr;height:auto;min-height:124px}
+ .vx-rcard-body{padding:10px 12px;gap:6px}
+ .vx-rcard h3{font-size:16px}
+ .vx-rcard-btn{font-size:13.5px;line-height:1.25;padding:9px 14px;min-height:40px;display:flex;align-items:center}
+ .vx-why-grid{grid-template-columns:1fr}
+ .vx-gal-grid{grid-template-columns:1fr 1fr;gap:10px}
+ .vx-gal-grid figcaption{font-size:13px;padding:7px 9px}
+ .vx-video-in{padding:14px;border-radius:16px}
+ .vx-video-txt h2{font-size:21px}
+ .vx-other{line-height:2.1}
+ .vx-other a,.vx-travel-links a{display:inline-block;padding:4px 2px}
+}
+@media (prefers-reduced-motion:reduce){.vx-rcard a{transition:none}.vx-rcard a:hover{transform:none}}
