@@ -62,9 +62,13 @@
   <url><loc>https://vuvexe.com/bai-viet/sai-gon-nha-trang.html</loc><lastmod>2026-09-30</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-da-lat-di-sai-gon.html</loc><lastmod>2026-09-30</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-da-nang-di-da-lat.html</loc><lastmod>2026-10-28</lastmod><priority>0.7</priority></url>
+  <url><loc>https://vuvexe.com/bai-viet/xe-da-lat-di-da-nang.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-da-nang-di-ha-noi.html</loc><lastmod>2026-10-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://vuvexe.com/bai-viet/xe-ha-noi-di-da-nang.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-da-nang-di-nha-trang.html</loc><lastmod>2026-10-27</lastmod><priority>0.7</priority></url>
+  <url><loc>https://vuvexe.com/bai-viet/xe-nha-trang-di-da-nang.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-da-nang-di-sai-gon.html</loc><lastmod>2026-10-26</lastmod><priority>0.7</priority></url>
+  <url><loc>https://vuvexe.com/bai-viet/xe-sai-gon-di-da-nang.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-hue-di-da-lat.html</loc><lastmod>2026-11-19</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-da-lat-di-hue.html</loc><lastmod>2026-11-19</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-hue-di-ha-noi.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -178,6 +182,7 @@
   <url><loc>https://vuvexe.com/bai-viet/du-lich-quang-binh-bang-xe-khach.html</loc><lastmod>2026-11-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/meo/meo-63.html</loc><lastmod>2026-11-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-da-nang-di-quy-nhon.html</loc><lastmod>2026-11-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://vuvexe.com/bai-viet/xe-quy-nhon-di-da-nang.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/meo/meo-64.html</loc><lastmod>2026-11-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/xe-quang-binh-di-hue.html</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
   <url><loc>https://vuvexe.com/bai-viet/thue-xe-4-cho-dong-ha-khe-sanh.html</loc><lastmod>2026-11-22</lastmod><priority>0.7</priority></url>
