@@ -89,3 +89,6 @@ header:not([class])>.wrap{display:grid;grid-template-columns:auto 1fr;column-gap
 .bottom{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 8px;padding:6px 9px}
 .bottom a{white-space:nowrap;margin-left:0;padding:6px 12px}
 body:has(.bottom){padding-bottom:78px}
+/* Neo tới mục chiều về / Tam Kỳ: chừa chỗ cho thanh đầu trang ghim */
+#chieu-ve,#tam-ky{scroll-margin-top:12px}
+@media(min-width:901px){#chieu-ve,#tam-ky{scroll-margin-top:84px}}
